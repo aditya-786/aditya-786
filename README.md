@@ -27,7 +27,7 @@ open-source AI systems — agent frameworks, inference engines, eval harnesses, 
 ## 🤖 Open-source contributions to AI projects
 
 <!-- CONTRIB:START -->
-> **9 merged · 2 approved · 15 in review** across **8 open-source projects** totalling **425.9k★**  
+> **9 merged · 2 approved · 15 in review** across **8 open-source projects** totalling **426.1k★**  
 > _Every PR is self-found and ships with a fail-before / pass-after test. Status reflects live GitHub state._
 
 | Project | Contribution | Stars | Status |
